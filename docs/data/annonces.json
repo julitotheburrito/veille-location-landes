@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-27T15:39:48+00:00",
+ "maj": "2026-11-28T17:09:50+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-11-27T15:39:48+00:00",
-   "nb": 21
+   "ok_le": "2026-11-28T17:09:50+00:00",
+   "nb": 20
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-11-27T15:39:48+00:00",
+   "ok_le": "2026-11-28T17:09:50+00:00",
    "nb": 13
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-11-27T15:39:48+00:00",
+   "ok_le": "2026-11-28T17:09:50+00:00",
    "nb": 3
   }
  },
@@ -304,7 +304,7 @@
    "saisonnier": false,
    "extrait": "À louer - Studio meublé de 26,03 m² avec terrasse, jardin et parking à Léon (40) Installez vous dans ce joli studio meublé situé dans une résidence neuve et moderne, au cœur de Léon. Avec ses 26,03 m² parfaitement agencé",
    "vu_le": "2026-11-19T16:19:49+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Citya Gessic Martine",
    "dispo": null,
    "tel": "0682288956",
@@ -312,7 +312,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-11-28T17:09:50+00:00"
   },
   {
    "id": "paruvendu:1297678029",
