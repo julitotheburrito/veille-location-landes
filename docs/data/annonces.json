@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T08:09:48+00:00",
+ "maj": "2026-11-30T08:39:48+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-11-30T08:09:48+00:00",
+   "ok_le": "2026-11-30T08:39:48+00:00",
    "nb": 20
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-11-30T08:09:48+00:00",
-   "nb": 13
+   "ok_le": "2026-11-30T08:39:48+00:00",
+   "nb": 12
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-11-30T08:09:48+00:00",
+   "ok_le": "2026-11-30T08:39:48+00:00",
    "nb": 2
   }
  },
@@ -1098,7 +1098,7 @@
    "saisonnier": false,
    "extrait": "Cette photo présente une terrasse ensoleillée avec un mobilier de jardin en bois, un parasol et une balustrade, offrant une vue sur un jardin verdoyant et luxuriant. L'espace extérieur est idéal pour se détendre et profi",
    "vu_le": "2026-11-03T12:13:42+00:00",
-   "actif": true,
+   "actif": false,
    "ancien_loyer": 1635,
    "agence": "Orpi Adour Ocean",
    "dispo": null,
@@ -1110,7 +1110,8 @@
     "meuble",
     "publie",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-11-30T08:39:48+00:00"
   },
   {
    "id": "orpi:b203f159-dfa8-4ae2-9d48-15e83be6ce05",
