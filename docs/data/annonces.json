@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T07:59:51+00:00",
+ "maj": "2026-12-01T13:19:51+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-01T07:59:51+00:00",
+   "ok_le": "2026-12-01T13:19:51+00:00",
    "nb": 21
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-01T07:59:51+00:00",
-   "nb": 12
+   "ok_le": "2026-12-01T13:19:51+00:00",
+   "nb": 13
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-01T07:59:51+00:00",
+   "ok_le": "2026-12-01T13:19:51+00:00",
    "nb": 2
   }
  },
@@ -813,6 +813,37 @@
     "tel"
    ],
    "retire_le": "2026-11-23T07:59:47+00:00"
+  },
+  {
+   "id": "orpi:8c5658f0-be86-4399-a0a0-0736589ec29e",
+   "source": "Orpi",
+   "url": "https://www.orpi.com/annonce-location-appartement-t3-vieux-boucau-les-bains-40480-8c5658f0-be86-4399-a0a0-0736589ec29e/",
+   "titre": "Appartement 3 pièces",
+   "ville": "Vieux-Boucau-les-Bains",
+   "cp": null,
+   "type": "appartement",
+   "loyer": 968,
+   "pieces": 3,
+   "chambres": 2,
+   "surface": 60.43,
+   "meuble": false,
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/8c5658f0-be86-4399-a0a0-0736589ec29e--ff5da2f1-c7d7-4b9c-a4d3-4e1114d9174a.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=11833059b1aec489597cf5e57435417516910a7f",
+   "publie": "2026-10-29",
+   "saisonnier": false,
+   "extrait": "Appartement à louer à Vieux-Boucau-les-Bains",
+   "vu_le": "2026-12-01T13:19:51+00:00",
+   "actif": true,
+   "agence": "Orpi Agence J P Bouquet",
+   "tel": "05 58 48 13 50",
+   "dispo": null,
+   "details": [
+    "agence",
+    "chambres",
+    "dispo",
+    "meuble",
+    "publie",
+    "tel"
+   ]
   },
   {
    "id": "bienici:hektor-DUOCOM_1-82",
