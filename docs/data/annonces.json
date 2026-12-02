@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T06:49:49+00:00",
+ "maj": "2026-12-02T06:59:49+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-02T06:49:49+00:00",
+   "ok_le": "2026-12-02T06:59:49+00:00",
    "nb": 21
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-02T06:49:49+00:00",
+   "ok_le": "2026-12-02T06:59:49+00:00",
    "nb": 13
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-02T06:49:49+00:00",
+   "ok_le": "2026-12-02T06:59:49+00:00",
    "nb": 3
   }
  },
@@ -47,15 +47,15 @@
    "chambres": 2,
    "surface": 95.0,
    "meuble": true,
-   "photo": "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/85/06/L2JpZW5zLzM0Mjk2NDEyL3g2YjBlYzkwZjVkYzI3PzIwMjYxMjAyMDczOTAy_rct?func=crop&w=320&gravity=auto",
+   "photo": "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/9f/b5/L2JpZW5zLzM0Mjk2NDEyL3g2YjBlYzkwZjVkYzI3PzIwMjYxMjAyMDc1MDQ0_rct?func=crop&w=320&gravity=auto",
    "publie": "2026-12-02",
    "saisonnier": false,
-   "extrait": "Location appartement 3 pièces. iad france - marie-astrid vandamme vous propose: seignosse - appartement - t3 95m² - 2xparkings - lumineux dans un cadre de vie agréable à seignosse en plein centre, cet appartement t3 meub",
+   "extrait": "Bien situé à Seignosse, appartement T3 meublé de 95 m² au premier étage. Il dispose de 2 chambres spacieuses, d'un séjour lumineux avec balcon, d'une cuisine séparée et de 2 places de parking. Chauffage par climatisation",
    "vu_le": "2026-12-02T06:49:49+00:00",
    "actif": true,
    "agence": null,
-   "tel": null,
    "dispo": null,
+   "tel": null,
    "details": [
     "agence",
     "dispo",
