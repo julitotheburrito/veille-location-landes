@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T00:49:48+00:00",
+ "maj": "2026-12-03T01:39:57+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-03T00:49:48+00:00",
+   "ok_le": "2026-12-03T01:39:57+00:00",
    "nb": 20
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-03T00:49:48+00:00",
+   "ok_le": "2026-12-03T01:39:57+00:00",
    "nb": 14
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-03T00:49:48+00:00",
+   "ok_le": "2026-12-03T01:39:57+00:00",
    "nb": 3
   }
  },
@@ -94,19 +94,19 @@
    "id": "paruvendu:1298162612",
    "source": "ParuVendu",
    "url": "https://www.paruvendu.fr/immobilier/location/appartement/1298162612A1KILHAP000",
-   "titre": "Appartement 3 pièces",
+   "titre": "Appartement",
    "ville": "Seignosse",
    "cp": null,
    "type": "appartement",
    "loyer": 1100,
-   "pieces": 3,
+   "pieces": null,
    "chambres": 2,
    "surface": 95.0,
    "meuble": true,
    "photo": "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/83/86/L2JpZW5zLzM0Mjk2NDEyL3g2YjBlYzkwZjVkYzI3PzIwMjYxMjAyMTExNzUw_rct?func=crop&w=320&gravity=auto",
-   "publie": "2026-12-02",
+   "publie": null,
    "saisonnier": false,
-   "extrait": "Bien situé à Seignosse, appartement T3 meublé de 95 m² au premier étage. Il dispose de 2 chambres spacieuses, d'un séjour lumineux avec balcon, d'une cuisine séparée et de 2 places de parking. Chauffage par climatisation",
+   "extrait": "Bien situÃ© Ã Seignosse, appartement T3 meublÃ© de 95 mÂ² au premier Ã©tage. Il dispose de 2 chambres spacieuses, d'un sÃ©jour lumineux avec balcon, d'une cuisine sÃ©parÃ©e et de 2 places de parking. Chauffage par climat",
    "vu_le": "2026-12-02T06:49:49+00:00",
    "actif": true,
    "agence": null,
