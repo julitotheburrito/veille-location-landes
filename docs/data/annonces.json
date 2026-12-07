@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T08:09:48+00:00",
+ "maj": "2026-12-07T09:49:50+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-07T08:09:48+00:00",
+   "ok_le": "2026-12-07T09:49:50+00:00",
    "nb": 20
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-07T08:09:48+00:00",
-   "nb": 15
+   "ok_le": "2026-12-07T09:49:50+00:00",
+   "nb": 16
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-07T08:09:48+00:00",
+   "ok_le": "2026-12-07T09:49:50+00:00",
    "nb": 3
   }
  },
@@ -405,6 +405,37 @@
     "agence",
     "tel",
     "dispo"
+   ]
+  },
+  {
+   "id": "orpi:7141706b-0dfd-43b3-9e50-a433107faead",
+   "source": "Orpi",
+   "url": "https://www.orpi.com/annonce-location-maison-t4-moliets-et-maa-40660-7141706b-0dfd-43b3-9e50-a433107faead/",
+   "titre": "Maison 4 pièces",
+   "ville": "Moliets-et-Maa",
+   "cp": null,
+   "type": "maison",
+   "loyer": 1700,
+   "pieces": 4,
+   "chambres": 3,
+   "surface": 100.0,
+   "meuble": true,
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/7141706b-0dfd-43b3-9e50-a433107faead--01a36378-7e33-4a70-af10-081d7a7c4add.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=e1b8b34ad82db7c978366d68c2e0cb30a1062615",
+   "publie": "2026-11-27",
+   "saisonnier": false,
+   "extrait": "Maison à louer à Moliets-et-Maa",
+   "vu_le": "2026-12-07T09:49:50+00:00",
+   "actif": true,
+   "agence": "Orpi Agence Du Centre",
+   "tel": "05 58 74 19 14",
+   "dispo": null,
+   "details": [
+    "agence",
+    "chambres",
+    "dispo",
+    "meuble",
+    "publie",
+    "tel"
    ]
   },
   {
