@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T14:59:59+00:00",
+ "maj": "2026-12-08T15:29:53+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-08T14:59:59+00:00",
+   "ok_le": "2026-12-08T15:29:53+00:00",
    "nb": 20
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-08T14:59:59+00:00",
-   "nb": 16
+   "ok_le": "2026-12-08T15:29:53+00:00",
+   "nb": 14
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-08T14:59:59+00:00",
+   "ok_le": "2026-12-08T15:29:53+00:00",
    "nb": 3
   }
  },
@@ -454,7 +454,7 @@
    "saisonnier": false,
    "extrait": "Maison à louer à Moliets-et-Maa",
    "vu_le": "2026-12-07T09:49:50+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Orpi Agence Du Centre",
    "dispo": null,
    "tel": "05 58 74 19 14",
@@ -465,7 +465,8 @@
     "meuble",
     "publie",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-08T15:29:53+00:00"
   },
   {
    "id": "bienici:hektor-landifornia-1380",
@@ -825,7 +826,7 @@
    "saisonnier": false,
    "extrait": "Ce studio lumineux et moderne offre un espace de vie ouvert avec une cuisine équipée. Idéalement situé, il dispose d'une grande fenêtre pour une luminosité optimale.\nMoné Martinaud Gestion Soustons - Soustons",
    "vu_le": "2026-11-04T08:49:48+00:00",
-   "actif": true,
+   "actif": false,
    "ancien_loyer": 780,
    "agence": "Orpi Mone Martinaud Gestion Soustons",
    "dispo": null,
@@ -837,7 +838,8 @@
     "meuble",
     "publie",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-08T15:29:53+00:00"
   },
   {
    "id": "orpi:800fe535-33ce-407f-95b9-8faf46020f30",
