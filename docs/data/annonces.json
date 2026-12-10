@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T16:09:49+00:00",
+ "maj": "2026-12-10T16:19:55+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-10T16:09:49+00:00",
+   "ok_le": "2026-12-10T16:19:55+00:00",
    "nb": 21
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-10T16:09:49+00:00",
+   "ok_le": "2026-12-10T16:19:55+00:00",
    "nb": 14
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-10T16:09:49+00:00",
+   "ok_le": "2026-12-10T16:19:55+00:00",
    "nb": 3
   }
  },
@@ -1021,35 +1021,6 @@
     "tel",
     "dispo"
    ]
-  },
-  {
-   "id": "bienici:immo-facile-61616344",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/immo-facile-61616344",
-   "titre": "Appartement Vielle Saint Girons 3 pièce(s) 63.41 m2",
-   "ville": "Vielle-Saint-Girons",
-   "cp": "40560",
-   "type": "appartement",
-   "loyer": 765,
-   "pieces": 3,
-   "chambres": 2,
-   "surface": 63.41,
-   "meuble": false,
-   "photo": "https://file.bienici.com/photo/immo-facile-61616344_media.immo-facile.com_office2_ac3_36189_catalog_images_pr_p_6_1_6_1_6_3_4_4_61616344a.jpg_DATEMAJ_13_11_2026-10_08_42",
-   "publie": "2026-10-21T14:21:40.256Z",
-   "saisonnier": false,
-   "extrait": "Résidence neuve, proche des commodités, appartement T3 situé au premier et dernier étage comprenant un séjour cuisine équipée donnant sur balcon, un cellier, deux chambres, une salle d'eau, un wc, deux places de parking.",
-   "vu_le": "2026-11-03T10:19:24+00:00",
-   "actif": false,
-   "agence": "AGENCE DES PINS",
-   "tel": "05 58 89 79 12",
-   "dispo": null,
-   "details": [
-    "agence",
-    "tel",
-    "dispo"
-   ],
-   "retire_le": "2026-11-26T16:09:54+00:00"
   },
   {
    "id": "paruvendu:1296422802",
