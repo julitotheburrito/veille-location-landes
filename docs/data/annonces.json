@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T00:29:47+00:00",
+ "maj": "2026-12-13T04:49:47+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-13T00:29:47+00:00",
-   "nb": 21
+   "ok_le": "2026-12-13T04:49:47+00:00",
+   "nb": 20
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-13T00:29:47+00:00",
+   "ok_le": "2026-12-13T04:49:47+00:00",
    "nb": 13
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-13T00:29:47+00:00",
+   "ok_le": "2026-12-13T04:49:47+00:00",
    "nb": 3
   }
  },
@@ -369,7 +369,7 @@
    "saisonnier": false,
    "extrait": "iad France - Marie-Astrid Vandamme vous propose: SEIGNOSSE - APPARTEMENT - T3 95M² - 2XPARKINGS - LUMINEUX Dans un cadre de vie agréable à Seignosse en plein centre, cet appartement T3 meublé et rénové de 95 m² habitable",
    "vu_le": "2026-11-30T22:39:49+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "IAD France / Marie-Astrid Vandamme",
    "dispo": null,
    "tel": "0626486221",
@@ -377,7 +377,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-13T04:49:47+00:00"
   },
   {
    "id": "bienici:guy-hoquet-immo-facile-6844211",
