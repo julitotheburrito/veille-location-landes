@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T10:29:48+00:00",
+ "maj": "2026-12-14T10:59:54+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T10:29:48+00:00",
+   "ok_le": "2026-12-14T10:59:54+00:00",
    "nb": 20
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T10:29:48+00:00",
-   "nb": 12
+   "ok_le": "2026-12-14T10:59:54+00:00",
+   "nb": 13
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T10:29:48+00:00",
+   "ok_le": "2026-12-14T10:59:54+00:00",
    "nb": 2
   }
  },
@@ -512,7 +512,7 @@
    "saisonnier": false,
    "extrait": "Maison à louer à Moliets-et-Maa",
    "vu_le": "2026-12-07T09:49:50+00:00",
-   "actif": false,
+   "actif": true,
    "agence": "Orpi Agence Du Centre",
    "dispo": null,
    "tel": "05 58 74 19 14",
@@ -523,8 +523,7 @@
     "meuble",
     "publie",
     "tel"
-   ],
-   "retire_le": "2026-12-14T07:29:50+00:00"
+   ]
   },
   {
    "id": "bienici:hektor-landifornia-1380",
@@ -851,17 +850,18 @@
    "ville": "Soustons",
    "cp": null,
    "type": "maison",
-   "loyer": 1650,
+   "loyer": 1490,
    "pieces": 4,
    "chambres": 3,
    "surface": 84.22,
    "meuble": true,
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/3b158f79-be9b-4508-9350-300e3a9c161a--2ba64394-a6e0-4aa4-9d44-1102dee394df.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=89f0c12ed231113cb7cc7db2a5243b258cf2fbba",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/3b158f79-be9b-4508-9350-300e3a9c161a--e5364151-8410-4c5d-9ba4-e9adbf6cacbb.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=da2c6bbecd72eae70fdfae382c72c906fe0ac518",
    "publie": "2026-11-03",
    "saisonnier": false,
    "extrait": "Maison à louer à Soustons",
    "vu_le": "2026-11-03T14:51:39+00:00",
    "actif": true,
+   "ancien_loyer": 1650,
    "agence": "Orpi Mone Martinaud Gestion Soustons",
    "dispo": null,
    "tel": "05 58 41 12 90",
