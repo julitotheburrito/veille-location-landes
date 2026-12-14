@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T09:29:47+00:00",
+ "maj": "2026-12-14T10:29:48+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T09:29:47+00:00",
+   "ok_le": "2026-12-14T10:29:48+00:00",
    "nb": 20
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T09:29:47+00:00",
+   "ok_le": "2026-12-14T10:29:48+00:00",
    "nb": 12
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T09:29:47+00:00",
+   "ok_le": "2026-12-14T10:29:48+00:00",
    "nb": 2
   }
  },
@@ -1218,12 +1218,12 @@
    "ville": "Soustons",
    "cp": null,
    "type": "appartement",
-   "loyer": 725,
+   "loyer": 750,
    "pieces": 2,
    "chambres": 1,
-   "surface": 36.49,
+   "surface": 37.0,
    "meuble": true,
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c5cc6e7a-60be-4fc3-aef8-21c28c011479--f3e0f69e-13f1-4360-a446-459a450293f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=aa87a8d7e70b773491e1d748a7ca7d791e268962",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c5cc6e7a-60be-4fc3-aef8-21c28c011479--7256945d-7887-4c7b-8331-d72c430ed553.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=f43e41c407cc6c95800b416ba85787c6bd48da5b",
    "publie": "2025-11-19",
    "saisonnier": false,
    "extrait": "Appartement à louer à Soustons",
