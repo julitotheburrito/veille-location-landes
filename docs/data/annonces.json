@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T06:19:50+00:00",
+ "maj": "2026-12-14T07:29:50+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T06:19:50+00:00",
+   "ok_le": "2026-12-14T07:29:50+00:00",
    "nb": 20
   },
   "orpi": {
-   "echecs": 1,
-   "erreur": "RuntimeError: aucune page Orpi n'a répondu",
-   "ok_le": "2026-12-14T03:49:48+00:00",
-   "nb": 13
+   "echecs": 0,
+   "erreur": null,
+   "ok_le": "2026-12-14T07:29:50+00:00",
+   "nb": 12
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T06:19:50+00:00",
+   "ok_le": "2026-12-14T07:29:50+00:00",
    "nb": 2
   }
  },
@@ -484,7 +484,7 @@
    "saisonnier": false,
    "extrait": "Maison à louer à Moliets-et-Maa",
    "vu_le": "2026-12-07T09:49:50+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Orpi Agence Du Centre",
    "dispo": null,
    "tel": "05 58 74 19 14",
@@ -495,7 +495,8 @@
     "meuble",
     "publie",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-14T07:29:50+00:00"
   },
   {
    "id": "bienici:hektor-landifornia-1380",
