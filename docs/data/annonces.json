@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T13:59:47+00:00",
+ "maj": "2026-12-14T14:29:48+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T13:59:47+00:00",
+   "ok_le": "2026-12-14T14:29:48+00:00",
    "nb": 21
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T13:59:47+00:00",
+   "ok_le": "2026-12-14T14:29:48+00:00",
    "nb": 13
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T13:59:47+00:00",
+   "ok_le": "2026-12-14T14:29:48+00:00",
    "nb": 3
   }
  },
@@ -103,15 +103,15 @@
    "chambres": 3,
    "surface": 90.0,
    "meuble": null,
-   "photo": "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/65/7e/L2MtNmIxZmUyMTc1NjhjYmFkNGI0MDkyNmU5LWQwMTc3NjY0YzA2MjUxY2ZkYTljYTM5MWRhYmQ1NWYzNmVkZmU5ZGZiZWNhMjQyM2FjZmQ4ZThjMzg4MGNjMDkuanBnPzIwMjYxMjE0MTQ1NDAy_rct?func=crop&w=320&gravity=auto",
+   "photo": "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/cc/f9/L2MtNmIxZmUyMTc1NjhjYmFkNGI0MDkyNmU5LWQwMTc3NjY0YzA2MjUxY2ZkYTljYTM5MWRhYmQ1NWYzNmVkZmU5ZGZiZWNhMjQyM2FjZmQ4ZThjMzg4MGNjMDkuanBnPzIwMjYxMjE0MTUyMzA5_rct?func=crop&w=320&gravity=auto",
    "publie": "2026-12-14",
    "saisonnier": false,
-   "extrait": "Maison neuve plein centre village.. maison de 90 m2 à louer sur messanges maison neuve, plain centre de messanges. École et commerces à 2 minutes à pied. 3 chambres dont une au rdc avec salle de douche. 2 chambres à l'ét",
+   "extrait": "Maison neuve de 90 m2 à louer, située en plein centre de Messanges. Comprend 3 chambres, cuisine ouverte, salle de bains, terrasse et jardin de 150 m2. Proximité école et commerces. 2 places de parking extérieures. Proje",
    "vu_le": "2026-12-14T13:59:47+00:00",
    "actif": true,
    "agence": null,
-   "tel": null,
    "dispo": null,
+   "tel": null,
    "details": [
     "agence",
     "dispo",
