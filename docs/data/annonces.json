@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T08:29:49+00:00",
+ "maj": "2026-12-14T08:49:49+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T08:29:49+00:00",
+   "ok_le": "2026-12-14T08:49:49+00:00",
    "nb": 20
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T08:29:49+00:00",
+   "ok_le": "2026-12-14T08:49:49+00:00",
    "nb": 12
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T08:29:49+00:00",
+   "ok_le": "2026-12-14T08:49:49+00:00",
    "nb": 2
   }
  },
@@ -1146,39 +1146,6 @@
     "meuble",
     "tel"
    ]
-  },
-  {
-   "id": "orpi:1532a52d-a2a0-4235-9124-a4a279437d51",
-   "source": "Orpi",
-   "url": "https://www.orpi.com/annonce-location-maison-t4-seignosse-40510-1532a52d-a2a0-4235-9124-a4a279437d51/",
-   "titre": "Maison 4 pièces",
-   "ville": "Seignosse",
-   "cp": null,
-   "type": "maison",
-   "loyer": 1495,
-   "pieces": 4,
-   "chambres": 3,
-   "surface": 96.62,
-   "meuble": false,
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1532a52d-a2a0-4235-9124-a4a279437d51--f0b8ccba-321a-444d-ae10-cad1ff035e19.jpeg?p=estate-result-item&ci_url_encoded=1&ci_sign=37080c4c19e3c78e96d6a90b4ea68174889a3e69",
-   "publie": "2026-09-17",
-   "saisonnier": false,
-   "extrait": "Cette photo présente une terrasse ensoleillée avec un mobilier de jardin en bois, un parasol et une balustrade, offrant une vue sur un jardin verdoyant et luxuriant. L'espace extérieur est idéal pour se détendre et profi",
-   "vu_le": "2026-11-03T12:13:42+00:00",
-   "actif": false,
-   "ancien_loyer": 1635,
-   "agence": "Orpi Adour Ocean",
-   "dispo": null,
-   "tel": "05 59 52 95 90",
-   "details": [
-    "agence",
-    "chambres",
-    "dispo",
-    "meuble",
-    "publie",
-    "tel"
-   ],
-   "retire_le": "2026-11-30T08:39:48+00:00"
   },
   {
    "id": "orpi:b203f159-dfa8-4ae2-9d48-15e83be6ce05",
