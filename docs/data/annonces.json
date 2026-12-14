@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T08:49:49+00:00",
+ "maj": "2026-12-14T08:59:48+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T08:49:49+00:00",
+   "ok_le": "2026-12-14T08:59:48+00:00",
    "nb": 20
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T08:49:49+00:00",
+   "ok_le": "2026-12-14T08:59:48+00:00",
    "nb": 12
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T08:49:49+00:00",
+   "ok_le": "2026-12-14T08:59:48+00:00",
    "nb": 2
   }
  },
@@ -1030,7 +1030,7 @@
    "ville": "Soustons",
    "cp": null,
    "type": "appartement",
-   "loyer": 820,
+   "loyer": 970,
    "pieces": 4,
    "chambres": 3,
    "surface": 85.2,
