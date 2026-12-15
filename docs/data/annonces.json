@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T11:39:49+00:00",
+ "maj": "2026-12-15T11:49:47+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,23 +17,135 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T11:39:49+00:00",
-   "nb": 22
+   "ok_le": "2026-12-15T11:49:47+00:00",
+   "nb": 26
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T11:39:49+00:00",
+   "ok_le": "2026-12-15T11:49:47+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T11:39:49+00:00",
+   "ok_le": "2026-12-15T11:49:47+00:00",
    "nb": 3
   }
  },
  "annonces": [
+  {
+   "id": "bienici:guy-hoquet-18-GT0383-2515",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0383-2515",
+   "titre": "Appartement Seignosse 2 pièces 31 m2",
+   "ville": "Seignosse",
+   "cp": "40510",
+   "type": "appartement",
+   "loyer": 790,
+   "pieces": 2,
+   "chambres": 1,
+   "surface": 31,
+   "meuble": false,
+   "photo": "https://file.bienici.com/photo/guy-hoquet-18-GT0383-2515_d2m2j20yzublln.cloudfront.net_825_1043479_151d60dd-59b8-52e2-a4b6-cb4a5913d8f0.jpg",
+   "publie": "2026-12-15T11:29:48.392Z",
+   "saisonnier": false,
+   "extrait": "Plage des Bourdaines, très bel appartement de 31 m² située au 2ème et dernier étage d'une résidence. Vous disposerez d'un séjour avec coin cuisine aménagé et équipée, d'une chambre séparée et d'un espace couchage supplém",
+   "vu_le": "2026-12-15T11:49:47+00:00",
+   "actif": true,
+   "agence": "Guy Hoquet SOUSTONS",
+   "tel": "0558410333",
+   "dispo": null,
+   "details": [
+    "agence",
+    "dispo",
+    "tel"
+   ]
+  },
+  {
+   "id": "bienici:guy-hoquet-18-GT0383-2510",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0383-2510",
+   "titre": "Studio centre- ville de Soustons",
+   "ville": "Soustons",
+   "cp": "40140",
+   "type": "appartement",
+   "loyer": 440,
+   "pieces": 1,
+   "chambres": null,
+   "surface": 25.02,
+   "meuble": false,
+   "photo": "https://file.bienici.com/photo/guy-hoquet-18-GT0383-2510_d2m2j20yzublln.cloudfront.net_825_1043555_137fbaf5-873b-57aa-9cbf-0747e3fcd271.jpg",
+   "publie": "2026-12-15T11:29:48.392Z",
+   "saisonnier": false,
+   "extrait": "Idéalement situé au centre-ville de Soustons, studio entièrement rénové avec de beaux volumes comprenant un séjour avec cuisine ouverte, un coin nuit, une salle d'eau et WC indépendant sur 48m² au sol. Bien rare sur le s",
+   "vu_le": "2026-12-15T11:49:47+00:00",
+   "actif": true,
+   "agence": "Guy Hoquet SOUSTONS",
+   "tel": "0558410333",
+   "dispo": null,
+   "details": [
+    "agence",
+    "dispo",
+    "tel"
+   ]
+  },
+  {
+   "id": "bienici:guy-hoquet-18-GT0383-2418",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0383-2418",
+   "titre": "Appartement T2 au bord du lac de Vieux Boucau",
+   "ville": "Vieux-Boucau-les-Bains",
+   "cp": "40480",
+   "type": "appartement",
+   "loyer": 780,
+   "pieces": 2,
+   "chambres": 1,
+   "surface": 47.15,
+   "meuble": false,
+   "photo": "https://file.bienici.com/photo/guy-hoquet-18-GT0383-2418_d2m2j20yzublln.cloudfront.net_825_1065853_c6311173-24ac-5f28-a747-efc35fc5219d.jpg",
+   "publie": "2026-12-15T11:29:48.392Z",
+   "saisonnier": false,
+   "extrait": "Dans une résidence récente, calme et sécurisée, idéalement située en bordure du lac marin de Vieux-Boucau, découvrez ce charmant T2 bis offrant un cadre de vie exceptionnel. Cet appartement avec jardinet offre différente",
+   "vu_le": "2026-12-15T11:49:47+00:00",
+   "actif": true,
+   "agence": "Guy Hoquet SOUSTONS",
+   "tel": "0558410333",
+   "dispo": null,
+   "details": [
+    "agence",
+    "dispo",
+    "tel"
+   ]
+  },
+  {
+   "id": "bienici:guy-hoquet-18-GT0383-123",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0383-123",
+   "titre": "Appartement centre- ville",
+   "ville": "Soustons",
+   "cp": "40140",
+   "type": "appartement",
+   "loyer": 520,
+   "pieces": 1,
+   "chambres": 1,
+   "surface": 30,
+   "meuble": false,
+   "photo": "https://file.bienici.com/photo/guy-hoquet-18-GT0383-123_d2m2j20yzublln.cloudfront.net_825_1056984_3b23c302-a443-5035-8317-2536dcc285e1.jpg",
+   "publie": "2026-12-15T11:29:48.392Z",
+   "saisonnier": false,
+   "extrait": "Dans une résidence au coeur de Soustons, découvrez cet appartement au 1er étage sans ascenseur. Cet appartement dispose d'un salon avec cuisine ouverte, une salle d'eau avec WC et un coin nuit. Agréable balcon et une pla",
+   "vu_le": "2026-12-15T11:49:47+00:00",
+   "actif": true,
+   "agence": "Guy Hoquet SOUSTONS",
+   "tel": "0558410333",
+   "dispo": null,
+   "details": [
+    "agence",
+    "dispo",
+    "tel"
+   ]
+  },
   {
    "id": "bienici:guy-hoquet-18-GT0068-9584",
    "source": "Bien'ici",
