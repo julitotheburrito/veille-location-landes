@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T06:09:49+00:00",
+ "maj": "2026-12-15T08:29:49+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T06:09:49+00:00",
+   "ok_le": "2026-12-15T08:29:49+00:00",
    "nb": 23
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T06:09:49+00:00",
+   "ok_le": "2026-12-15T08:29:49+00:00",
    "nb": 12
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T06:09:49+00:00",
+   "ok_le": "2026-12-15T08:29:49+00:00",
    "nb": 3
   }
  },
@@ -159,7 +159,7 @@
    "chambres": 3,
    "surface": 90.0,
    "meuble": null,
-   "photo": "https://img.paruvendu.fr/_static_/2026121409/communfo/img/sitemobile/transparent_1x1.png",
+   "photo": "https://img.paruvendu.fr/_static_/2026121509/communfo/img/sitemobile/transparent_1x1.png",
    "publie": "2026-12-14",
    "saisonnier": false,
    "extrait": "Maison neuve de 90 m2 à louer, située en plein centre de Messanges. Comprend 3 chambres, cuisine ouverte, salle de bains, terrasse et jardin de 150 m2. Proximité école et commerces. 2 places de parking extérieures. Proje",
@@ -1215,7 +1215,7 @@
    "chambres": 0,
    "surface": 181.0,
    "meuble": true,
-   "photo": "https://img.paruvendu.fr/_static_/2026121409/communfo/img/sitemobile/novisu-320x200.jpg",
+   "photo": "https://img.paruvendu.fr/_static_/2026121509/communfo/img/sitemobile/novisu-320x200.jpg",
    "publie": "2026-09-27",
    "saisonnier": false,
    "extrait": "Beau studio bien équipé à 400 m de la plage, parking. pour plus d'informations, vous pouvez contacter directement l'annonceur. merci.",
