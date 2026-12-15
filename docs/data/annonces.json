@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T15:29:57+00:00",
+ "maj": "2026-12-15T15:39:47+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T15:29:57+00:00",
+   "ok_le": "2026-12-15T15:39:47+00:00",
    "nb": 24
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T15:29:57+00:00",
-   "nb": 9
+   "ok_le": "2026-12-15T15:39:47+00:00",
+   "nb": 10
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T15:29:57+00:00",
+   "ok_le": "2026-12-15T15:39:47+00:00",
    "nb": 2
   }
  },
@@ -143,6 +143,37 @@
    "details": [
     "agence",
     "dispo",
+    "tel"
+   ]
+  },
+  {
+   "id": "orpi:a1519f34-a5d4-4d2c-b29c-5859cd866964",
+   "source": "Orpi",
+   "url": "https://www.orpi.com/annonce-location-appartement-t3-vieux-boucau-les-bains-40480-a1519f34-a5d4-4d2c-b29c-5859cd866964/",
+   "titre": "Appartement 3 pièces",
+   "ville": "Vieux-Boucau-les-Bains",
+   "cp": null,
+   "type": "appartement",
+   "loyer": 990,
+   "pieces": 3,
+   "chambres": 2,
+   "surface": 103.36,
+   "meuble": true,
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a1519f34-a5d4-4d2c-b29c-5859cd866964--625958f9-f223-4b41-ba85-e8c70a430284.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=756abe03c86f945a3bd4fafef353eae19e664a87",
+   "publie": "2026-12-15",
+   "saisonnier": false,
+   "extrait": "Appartement à louer à Vieux-Boucau-les-Bains",
+   "vu_le": "2026-12-15T15:39:47+00:00",
+   "actif": true,
+   "agence": "Orpi Adour Ocean",
+   "tel": "05 59 52 95 90",
+   "dispo": null,
+   "details": [
+    "agence",
+    "chambres",
+    "dispo",
+    "meuble",
+    "publie",
     "tel"
    ]
   },
