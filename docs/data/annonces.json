@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T20:19:49+00:00",
+ "maj": "2026-12-15T06:09:49+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T20:19:49+00:00",
+   "ok_le": "2026-12-15T06:09:49+00:00",
    "nb": 23
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T20:19:49+00:00",
+   "ok_le": "2026-12-15T06:09:49+00:00",
    "nb": 12
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-14T20:19:49+00:00",
+   "ok_le": "2026-12-15T06:09:49+00:00",
    "nb": 3
   }
  },
@@ -54,8 +54,8 @@
    "vu_le": "2026-12-14T20:19:49+00:00",
    "actif": true,
    "agence": "Guy Hoquet CASTETS",
-   "tel": "0558721000",
    "dispo": null,
+   "tel": "0558721000",
    "details": [
     "agence",
     "dispo",
@@ -82,8 +82,8 @@
    "vu_le": "2026-12-14T20:19:49+00:00",
    "actif": true,
    "agence": "Guy Hoquet CASTETS",
-   "tel": "0558721000",
    "dispo": null,
+   "tel": "0558721000",
    "details": [
     "agence",
     "dispo",
@@ -159,7 +159,7 @@
    "chambres": 3,
    "surface": 90.0,
    "meuble": null,
-   "photo": "https://img.paruvendu.fr/media_ext/_https_/aycp-image.s3.rbx.io.cloud.ovh.net/b0/32/L2MtNmIxZmUyMTc1NjhjYmFkNGI0MDkyNmU5LWQwMTc3NjY0YzA2MjUxY2ZkYTljYTM5MWRhYmQ1NWYzNmVkZmU5ZGZiZWNhMjQyM2FjZmQ4ZThjMzg4MGNjMDkuanBnPzIwMjYxMjE0MjAxOTUw_rct?func=crop&w=320&gravity=auto",
+   "photo": "https://img.paruvendu.fr/_static_/2026121409/communfo/img/sitemobile/transparent_1x1.png",
    "publie": "2026-12-14",
    "saisonnier": false,
    "extrait": "Maison neuve de 90 m2 à louer, située en plein centre de Messanges. Comprend 3 chambres, cuisine ouverte, salle de bains, terrasse et jardin de 150 m2. Proximité école et commerces. 2 places de parking extérieures. Proje",
