@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T15:39:47+00:00",
+ "maj": "2026-12-15T16:19:49+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T15:39:47+00:00",
-   "nb": 24
+   "ok_le": "2026-12-15T16:19:49+00:00",
+   "nb": 23
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T15:39:47+00:00",
+   "ok_le": "2026-12-15T16:19:49+00:00",
    "nb": 10
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T15:39:47+00:00",
+   "ok_le": "2026-12-15T16:19:49+00:00",
    "nb": 2
   }
  },
@@ -166,8 +166,8 @@
    "vu_le": "2026-12-15T15:39:47+00:00",
    "actif": true,
    "agence": "Orpi Adour Ocean",
-   "tel": "05 59 52 95 90",
    "dispo": null,
+   "tel": "05 59 52 95 90",
    "details": [
     "agence",
     "chambres",
@@ -830,7 +830,7 @@
    "saisonnier": false,
    "extrait": "Au bourg de Messanges à 5 minutes de la plage, Maison neuve mitoyenne de type 4 dans résidence calme, comprenant en rdc une chambre avec sa salle d'eau privative, un wc, une pièce de vie donnant sur une terrasse bois, à ",
    "vu_le": "2026-11-24T12:39:49+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "AGENCE DES PINS",
    "dispo": null,
    "tel": "05 58 89 79 12",
@@ -838,7 +838,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-15T16:19:49+00:00"
   },
   {
    "id": "bienici:guy-hoquet-immo-facile-7437407",
