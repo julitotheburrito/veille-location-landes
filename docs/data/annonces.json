@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T13:59:48+00:00",
+ "maj": "2026-12-15T14:09:47+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T13:59:48+00:00",
-   "nb": 26
+   "ok_le": "2026-12-15T14:09:47+00:00",
+   "nb": 24
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T13:59:48+00:00",
+   "ok_le": "2026-12-15T14:09:47+00:00",
    "nb": 9
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-15T13:59:48+00:00",
+   "ok_le": "2026-12-15T14:09:47+00:00",
    "nb": 2
   }
  },
@@ -537,7 +537,7 @@
    "saisonnier": false,
    "extrait": "Disponible à la location à LINXE (40260) et situé au 1er étage d'une résidence récente, découvrez cet appartement meublé de 66 m², comprenant un séjour lumineux de 29 m² avec cuisine ouverte aménagée et équipée, un celli",
    "vu_le": "2026-11-03T10:19:24+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Guy Hoquet CASTETS",
    "tel": "0558721000",
    "dispo": null,
@@ -545,7 +545,8 @@
     "agence",
     "tel",
     "dispo"
-   ]
+   ],
+   "retire_le": "2026-12-15T14:09:47+00:00"
   },
   {
    "id": "orpi:e11662fd-6da1-4145-a830-fcabf1de8e6f",
@@ -939,7 +940,7 @@
    "saisonnier": false,
    "extrait": "À louer à LINXE (40260), découvrez cet agréable appartement T2 de 45,64 m², idéalement situé en centre-ville, à proximité des commerces et des commodités. Situé au 1er étage d'un immeuble, cet appartement se compose d'un",
    "vu_le": "2026-11-17T17:59:51+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Guy Hoquet CASTETS",
    "dispo": null,
    "tel": "0558721000",
@@ -947,7 +948,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-15T14:09:47+00:00"
   },
   {
    "id": "bienici:ag400954-559674848",
