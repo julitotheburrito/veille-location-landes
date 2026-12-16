@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T13:29:49+00:00",
+ "maj": "2026-12-16T14:19:53+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,23 +17,54 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T13:29:49+00:00",
+   "ok_le": "2026-12-16T14:19:53+00:00",
    "nb": 18
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T13:29:49+00:00",
-   "nb": 10
+   "ok_le": "2026-12-16T14:19:53+00:00",
+   "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T13:29:49+00:00",
+   "ok_le": "2026-12-16T14:19:53+00:00",
    "nb": 2
   }
  },
  "annonces": [
+  {
+   "id": "orpi:03663ffc-1bc3-4b6a-92e0-9beb11503131",
+   "source": "Orpi",
+   "url": "https://www.orpi.com/annonce-location-maison-t4-magescq-40140-03663ffc-1bc3-4b6a-92e0-9beb11503131/",
+   "titre": "Maison 4 pièces",
+   "ville": "Magescq",
+   "cp": null,
+   "type": "maison",
+   "loyer": 1125,
+   "pieces": 4,
+   "chambres": 3,
+   "surface": 97.17,
+   "meuble": true,
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/03663ffc-1bc3-4b6a-92e0-9beb11503131--7362ba0d-5144-458a-b16b-1eaddee88279.JPG?p=estate-result-item&ci_url_encoded=1&ci_sign=070ff8c111bdfa1b80719d650b3c220265143bde",
+   "publie": "2026-12-16",
+   "saisonnier": false,
+   "extrait": "Maison à louer à Magescq",
+   "vu_le": "2026-12-16T14:19:53+00:00",
+   "actif": true,
+   "agence": "Orpi Mone Martinaud Gestion Soustons",
+   "tel": "05 58 41 12 90",
+   "dispo": null,
+   "details": [
+    "agence",
+    "chambres",
+    "dispo",
+    "meuble",
+    "publie",
+    "tel"
+   ]
+  },
   {
    "id": "bienici:guy-hoquet-18-GT0383-2515",
    "source": "Bien'ici",
