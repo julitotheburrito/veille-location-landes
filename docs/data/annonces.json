@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T15:00:01+00:00",
+ "maj": "2026-12-16T15:09:49+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T15:00:01+00:00",
+   "ok_le": "2026-12-16T15:09:49+00:00",
    "nb": 18
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T15:00:01+00:00",
-   "nb": 11
+   "ok_le": "2026-12-16T15:09:49+00:00",
+   "nb": 10
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T15:00:01+00:00",
+   "ok_le": "2026-12-16T15:09:49+00:00",
    "nb": 2
   }
  },
@@ -52,7 +52,7 @@
    "saisonnier": false,
    "extrait": "Maison à louer à Magescq",
    "vu_le": "2026-12-16T14:19:53+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Orpi Mone Martinaud Gestion Soustons",
    "dispo": null,
    "tel": "05 58 41 12 90",
@@ -63,7 +63,8 @@
     "meuble",
     "publie",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-16T15:09:49+00:00"
   },
   {
    "id": "bienici:guy-hoquet-18-GT0383-2515",
