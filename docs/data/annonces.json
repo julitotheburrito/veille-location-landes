@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T12:19:50+00:00",
+ "maj": "2026-12-16T12:29:49+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T12:19:50+00:00",
+   "ok_le": "2026-12-16T12:29:49+00:00",
    "nb": 19
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T12:19:50+00:00",
-   "nb": 11
+   "ok_le": "2026-12-16T12:29:49+00:00",
+   "nb": 10
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T12:19:50+00:00",
+   "ok_le": "2026-12-16T12:29:49+00:00",
    "nb": 2
   }
  },
@@ -1342,7 +1342,7 @@
    "saisonnier": false,
    "extrait": "Cette salle à manger baignée de lumière s'ouvre sur un jardin verdoyant. Elle comprend une table ovale en bois, quatre chaises confortables et un buffet de rangement élégant.\nAgence Du Centre - Léon",
    "vu_le": "2026-11-03T12:13:42+00:00",
-   "actif": true,
+   "actif": false,
    "ancien_loyer": 935,
    "agence": "Orpi Agence Du Centre",
    "dispo": null,
@@ -1354,7 +1354,8 @@
     "meuble",
     "publie",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-16T12:29:49+00:00"
   },
   {
    "id": "paruvendu:1290969118",
