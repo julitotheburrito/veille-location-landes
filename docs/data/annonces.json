@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T08:29:58+00:00",
+ "maj": "2026-12-16T12:19:50+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T08:29:58+00:00",
-   "nb": 23
+   "ok_le": "2026-12-16T12:19:50+00:00",
+   "nb": 19
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T08:29:58+00:00",
+   "ok_le": "2026-12-16T12:19:50+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-16T08:29:58+00:00",
+   "ok_le": "2026-12-16T12:19:50+00:00",
    "nb": 2
   }
  },
@@ -337,7 +337,7 @@
    "saisonnier": false,
    "extrait": "Plage des Bourdaines, très bel appartement de 31 m² située au 2ème et dernier étage d'une résidence. Vous disposerez d'un séjour avec coin cuisine aménagé et équipée, d'une chambre séparée et d'un espace couchage supplém",
    "vu_le": "2026-11-03T10:19:24+00:00",
-   "actif": true,
+   "actif": false,
    "ancien_loyer": 840,
    "agence": "Guy Hoquet L'Immobilier SOUSTONS",
    "tel": "05 58 41 03 33",
@@ -346,7 +346,8 @@
     "agence",
     "tel",
     "dispo"
-   ]
+   ],
+   "retire_le": "2026-12-16T12:19:50+00:00"
   },
   {
    "id": "bienici:hektor-DUOCOM_1-82",
@@ -540,7 +541,7 @@
    "saisonnier": false,
    "extrait": "Idéalement situé au centre-ville de Soustons, studio entièrement rénové avec de beaux volumes comprenant un séjour avec cuisine ouverte, un coin nuit, une salle d'eau et WC indépendant sur 48m² au sol. Bien rare sur le s",
    "vu_le": "2026-11-09T11:49:47+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Guy Hoquet L'Immobilier SOUSTONS",
    "dispo": null,
    "tel": "05 58 41 03 33",
@@ -548,7 +549,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-16T12:19:50+00:00"
   },
   {
    "id": "bienici:guy-hoquet-immo-facile-7767475",
@@ -858,7 +860,7 @@
    "saisonnier": false,
    "extrait": "Dans une résidence récente, calme et sécurisée, idéalement située en bordure du lac marin de Vieux-Boucau, découvrez ce charmant T2 bis offrant un cadre de vie exceptionnel. Cet appartement avec jardinet offre différente",
    "vu_le": "2026-11-23T11:09:50+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Guy Hoquet L'Immobilier SOUSTONS",
    "dispo": null,
    "tel": "05 58 41 03 33",
@@ -866,7 +868,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-16T12:19:50+00:00"
   },
   {
    "id": "bienici:guy-hoquet-immo-facile-2575733",
@@ -886,7 +889,7 @@
    "saisonnier": false,
    "extrait": "Dans une résidence au coeur du village, découvrez cet appartement refait à neuf disposant d'un salon avec cuisine ouverte, une salle d'eau et un coin nuit. Agréable balcon avec vue dégagée. Place de parking. Disponible m",
    "vu_le": "2026-11-23T11:09:50+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Guy Hoquet L'Immobilier SOUSTONS",
    "dispo": null,
    "tel": "05 58 41 03 33",
@@ -894,7 +897,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-16T12:19:50+00:00"
   },
   {
    "id": "bienici:guy-hoquet-immo-facile-7188502",
