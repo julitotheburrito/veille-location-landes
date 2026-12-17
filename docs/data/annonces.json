@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T14:29:49+00:00",
+ "maj": "2026-12-17T14:39:59+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-17T14:29:49+00:00",
+   "ok_le": "2026-12-17T14:39:59+00:00",
    "nb": 19
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-17T14:29:49+00:00",
-   "nb": 11
+   "ok_le": "2026-12-17T14:39:59+00:00",
+   "nb": 10
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-17T14:29:49+00:00",
+   "ok_le": "2026-12-17T14:39:59+00:00",
    "nb": 2
   }
  },
@@ -1127,7 +1127,7 @@
    "saisonnier": false,
    "extrait": "Maison à louer à Soustons",
    "vu_le": "2026-11-03T14:51:39+00:00",
-   "actif": true,
+   "actif": false,
    "ancien_loyer": 1650,
    "agence": "Orpi Mone Martinaud Gestion Soustons",
    "dispo": null,
@@ -1139,7 +1139,8 @@
     "meuble",
     "publie",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-17T14:39:59+00:00"
   },
   {
    "id": "orpi:22346ace-6f9c-4ebb-b006-0b4c0df3c9cd",
