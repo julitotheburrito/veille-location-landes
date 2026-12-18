@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T11:09:51+00:00",
+ "maj": "2026-12-18T11:20:09+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T11:09:51+00:00",
+   "ok_le": "2026-12-18T11:20:09+00:00",
    "nb": 17
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T11:09:51+00:00",
+   "ok_le": "2026-12-18T11:20:09+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T11:09:51+00:00",
+   "ok_le": "2026-12-18T11:20:09+00:00",
    "nb": 2
   }
  },
@@ -1462,7 +1462,7 @@
    "ville": "Soustons",
    "cp": null,
    "type": "appartement",
-   "loyer": 800,
+   "loyer": 750,
    "pieces": 3,
    "chambres": 2,
    "surface": 69.89,
@@ -1473,6 +1473,7 @@
    "extrait": "Appartement à louer à Soustons",
    "vu_le": "2026-11-03T12:13:42+00:00",
    "actif": true,
+   "ancien_loyer": 800,
    "agence": "Orpi Mone Martinaud Gestion Soustons",
    "dispo": null,
    "tel": "05 58 41 12 90",
