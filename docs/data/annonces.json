@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T10:19:52+00:00",
+ "maj": "2026-12-18T10:30:03+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T10:19:52+00:00",
-   "nb": 19
+   "ok_le": "2026-12-18T10:30:03+00:00",
+   "nb": 17
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T10:19:52+00:00",
-   "nb": 10
+   "ok_le": "2026-12-18T10:30:03+00:00",
+   "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T10:19:52+00:00",
+   "ok_le": "2026-12-18T10:30:03+00:00",
    "nb": 2
   }
  },
@@ -142,7 +142,7 @@
    "saisonnier": false,
    "extrait": "Plage des Bourdaines, très bel appartement de 31 m² située au 2ème et dernier étage d'une résidence. Vous disposerez d'un séjour avec coin cuisine aménagé et équipée, d'une chambre séparée et d'un espace couchage supplém",
    "vu_le": "2026-12-15T11:49:47+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Guy Hoquet SOUSTONS",
    "dispo": null,
    "tel": "0558410333",
@@ -150,7 +150,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-18T10:30:03+00:00"
   },
   {
    "id": "bienici:guy-hoquet-18-GT0383-2510",
@@ -170,7 +171,7 @@
    "saisonnier": false,
    "extrait": "Idéalement situé au centre-ville de Soustons, studio entièrement rénové avec de beaux volumes comprenant un séjour avec cuisine ouverte, un coin nuit, une salle d'eau et WC indépendant sur 48m² au sol. Bien rare sur le s",
    "vu_le": "2026-12-15T11:49:47+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Guy Hoquet SOUSTONS",
    "dispo": null,
    "tel": "0558410333",
@@ -178,7 +179,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-18T10:30:03+00:00"
   },
   {
    "id": "bienici:guy-hoquet-18-GT0383-2418",
@@ -690,7 +692,7 @@
    "saisonnier": false,
    "extrait": "Maison à louer à Vielle-Saint-Girons",
    "vu_le": "2026-12-02T18:39:51+00:00",
-   "actif": false,
+   "actif": true,
    "agence": "Orpi Agence Du Centre",
    "dispo": null,
    "tel": "05 58 74 19 14",
@@ -701,8 +703,7 @@
     "meuble",
     "publie",
     "tel"
-   ],
-   "retire_le": "2026-12-18T10:19:52+00:00"
+   ]
   },
   {
    "id": "bienici:iad-france-2169664",
