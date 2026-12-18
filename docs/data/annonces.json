@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T09:59:51+00:00",
+ "maj": "2026-12-18T10:09:53+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,23 +17,54 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T09:59:51+00:00",
+   "ok_le": "2026-12-18T10:09:53+00:00",
    "nb": 19
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T09:59:51+00:00",
-   "nb": 9
+   "ok_le": "2026-12-18T10:09:53+00:00",
+   "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T09:59:51+00:00",
+   "ok_le": "2026-12-18T10:09:53+00:00",
    "nb": 2
   }
  },
  "annonces": [
+  {
+   "id": "orpi:0824d5e9-9ca4-4acc-bf90-36f0ec5e2c32",
+   "source": "Orpi",
+   "url": "https://www.orpi.com/annonce-location-appartement-t1-seignosse-40510-0824d5e9-9ca4-4acc-bf90-36f0ec5e2c32/",
+   "titre": "Appartement 1 pièces",
+   "ville": "Seignosse",
+   "cp": null,
+   "type": "appartement",
+   "loyer": 500,
+   "pieces": 1,
+   "chambres": 0,
+   "surface": 17.07,
+   "meuble": true,
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/0824d5e9-9ca4-4acc-bf90-36f0ec5e2c32--5eaf5e26-997f-404e-912e-cc00a2598182.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=6f2b404db9ce8f1e12bbf2a755a82e0d8c4189da",
+   "publie": "2026-12-18",
+   "saisonnier": false,
+   "extrait": "Appartement à louer à Seignosse",
+   "vu_le": "2026-12-18T10:09:53+00:00",
+   "actif": true,
+   "agence": "Orpi Agence Dufau",
+   "tel": "05 58 43 37 44",
+   "dispo": null,
+   "details": [
+    "agence",
+    "chambres",
+    "dispo",
+    "meuble",
+    "publie",
+    "tel"
+   ]
+  },
   {
    "id": "bienici:guy-hoquet-18-GT0068-9594",
    "source": "Bien'ici",
@@ -659,7 +690,7 @@
    "saisonnier": false,
    "extrait": "Maison à louer à Vielle-Saint-Girons",
    "vu_le": "2026-12-02T18:39:51+00:00",
-   "actif": false,
+   "actif": true,
    "agence": "Orpi Agence Du Centre",
    "dispo": null,
    "tel": "05 58 74 19 14",
@@ -670,8 +701,7 @@
     "meuble",
     "publie",
     "tel"
-   ],
-   "retire_le": "2026-12-18T09:59:51+00:00"
+   ]
   },
   {
    "id": "bienici:iad-france-2169664",
