@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T18:39:53+00:00",
+ "maj": "2026-12-19T09:59:50+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,23 +17,54 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T18:39:53+00:00",
+   "ok_le": "2026-12-19T09:59:50+00:00",
    "nb": 17
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T18:39:53+00:00",
-   "nb": 10
+   "ok_le": "2026-12-19T09:59:50+00:00",
+   "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-18T18:39:53+00:00",
+   "ok_le": "2026-12-19T09:59:50+00:00",
    "nb": 2
   }
  },
  "annonces": [
+  {
+   "id": "orpi:f2359bba-a650-481b-b793-7a7dba854f64",
+   "source": "Orpi",
+   "url": "https://www.orpi.com/annonce-location-appartement-t2-seignosse-40510-f2359bba-a650-481b-b793-7a7dba854f64/",
+   "titre": "Appartement 2 pièces",
+   "ville": "Seignosse",
+   "cp": null,
+   "type": "appartement",
+   "loyer": 650,
+   "pieces": 2,
+   "chambres": 1,
+   "surface": 24.04,
+   "meuble": true,
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f2359bba-a650-481b-b793-7a7dba854f64--7bb7ca02-9dbd-491a-9d03-481165efe44f.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=2869347a8c1a4150be477e93873e923a6e25a6a3",
+   "publie": "2026-12-19",
+   "saisonnier": false,
+   "extrait": "Appartement à louer à Seignosse",
+   "vu_le": "2026-12-19T09:59:50+00:00",
+   "actif": true,
+   "agence": "Orpi Agence Dufau",
+   "tel": "05 58 43 37 44",
+   "dispo": null,
+   "details": [
+    "agence",
+    "chambres",
+    "dispo",
+    "meuble",
+    "publie",
+    "tel"
+   ]
+  },
   {
    "id": "orpi:0824d5e9-9ca4-4acc-bf90-36f0ec5e2c32",
    "source": "Orpi",
