@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T08:29:53+00:00",
+ "maj": "2026-12-21T12:10:04+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-21T08:29:53+00:00",
-   "nb": 17
+   "ok_le": "2026-12-21T12:10:04+00:00",
+   "nb": 16
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-21T08:29:53+00:00",
+   "ok_le": "2026-12-21T12:10:04+00:00",
    "nb": 12
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-21T08:29:53+00:00",
+   "ok_le": "2026-12-21T12:10:04+00:00",
    "nb": 2
   }
  },
@@ -547,7 +547,7 @@
    "saisonnier": false,
    "extrait": "Cet appartement tout équipé vous propose une entrée avec rangement, une chambre cabine avec lit superposé et une salle d'eau avec wc, une pièce de vie avec cuisiné aménagée et équipée donnant sur une terrasse couverte av",
    "vu_le": "2026-12-04T13:19:52+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "COURTES GROUPE",
    "dispo": "2026-11-05",
    "tel": "05 58 58 30 00",
@@ -555,7 +555,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-21T12:10:04+00:00"
   },
   {
    "id": "bienici:immo-facile-61829778",
