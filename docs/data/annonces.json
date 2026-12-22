@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T11:09:55+00:00",
+ "maj": "2026-12-22T11:59:53+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-22T11:09:55+00:00",
-   "nb": 18
+   "ok_le": "2026-12-22T11:59:53+00:00",
+   "nb": 17
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-22T11:09:55+00:00",
+   "ok_le": "2026-12-22T11:59:53+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-22T11:09:55+00:00",
+   "ok_le": "2026-12-22T11:59:53+00:00",
    "nb": 2
   }
  },
@@ -54,8 +54,8 @@
    "vu_le": "2026-12-22T11:09:55+00:00",
    "actif": true,
    "agence": "Guy Hoquet CAPBRETON",
-   "tel": "0558700000",
    "dispo": null,
+   "tel": "0558700000",
    "details": [
     "agence",
     "dispo",
@@ -82,8 +82,8 @@
    "vu_le": "2026-12-22T11:09:55+00:00",
    "actif": true,
    "agence": "Guy Hoquet SEIGNOSSE",
-   "tel": "0558700000",
    "dispo": null,
+   "tel": "0558700000",
    "details": [
     "agence",
     "dispo",
@@ -315,7 +315,7 @@
    "saisonnier": false,
    "extrait": "Dans une résidence récente, calme et sécurisée, idéalement située en bordure du lac marin de Vieux-Boucau, découvrez ce charmant T2 bis offrant un cadre de vie exceptionnel. Cet appartement avec jardinet offre différente",
    "vu_le": "2026-12-15T11:49:47+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Guy Hoquet SOUSTONS",
    "dispo": null,
    "tel": "0558410333",
@@ -323,7 +323,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-22T11:59:53+00:00"
   },
   {
    "id": "bienici:guy-hoquet-18-GT0383-123",
