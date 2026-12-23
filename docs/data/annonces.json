@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T08:49:55+00:00",
+ "maj": "2026-12-23T17:29:53+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-23T08:49:55+00:00",
-   "nb": 16
+   "ok_le": "2026-12-23T17:29:53+00:00",
+   "nb": 15
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-23T08:49:55+00:00",
+   "ok_le": "2026-12-23T17:29:53+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-23T08:49:55+00:00",
+   "ok_le": "2026-12-23T17:29:53+00:00",
    "nb": 2
   }
  },
@@ -199,7 +199,7 @@
    "saisonnier": false,
    "extrait": "À Linxe, cette maison meublée propose une organisation simple et efficace, pensée pour le quotidien. Dès l’entrée, on découvre une cuisine qui s’ouvre sur un salon lumineux, véritable pièce de vie de la maison. Un cellie",
    "vu_le": "2026-12-17T10:39:49+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "Guy Hoquet CASTETS",
    "dispo": null,
    "tel": "0558721000",
@@ -207,7 +207,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-23T17:29:53+00:00"
   },
   {
    "id": "orpi:03663ffc-1bc3-4b6a-92e0-9beb11503131",
