@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T12:59:50+00:00",
+ "maj": "2026-12-26T13:49:52+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-26T12:59:50+00:00",
+   "ok_le": "2026-12-26T13:49:52+00:00",
    "nb": 15
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-26T12:59:50+00:00",
+   "ok_le": "2026-12-26T13:49:52+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-26T12:59:50+00:00",
+   "ok_le": "2026-12-26T13:49:52+00:00",
    "nb": 3
   }
  },
@@ -75,15 +75,15 @@
    "chambres": 3,
    "surface": 85.0,
    "meuble": true,
-   "photo": "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/28/a7/LzU2MjA4Ni81Njk0NTY4OTQvcGhvdG9zLzEuanBnPzIwMjYxMjI2MTM0OTUx_rct?func=crop&w=320&gravity=auto",
+   "photo": "https://img.paruvendu.fr/_static_/2026122308/communfo/img/sitemobile/transparent_1x1.png",
    "publie": "2026-12-26",
    "saisonnier": false,
-   "extrait": "Appartement de 85m2 à louer sur seignosse. À louer sur seignosse appartement t4 meublé. ce logement d'une superficie de 85 m² est disponible immédiatement entre particuliers pour un loyer de 1690 € avantages du logement ",
+   "extrait": "À Seignosse, appartement T4 meublé de 85 m² à louer. Ce logement dispose d'un grand séjour, d'une cuisine équipée, d'un jardin, d'un balcon, ainsi que de deux salles de bain. Stationnement possible et proximité des comme",
    "vu_le": "2026-12-26T12:59:50+00:00",
    "actif": true,
    "agence": null,
-   "tel": null,
    "dispo": null,
+   "tel": null,
    "details": [
     "agence",
     "dispo",
