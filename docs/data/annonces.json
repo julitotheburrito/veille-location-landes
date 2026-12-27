@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T13:49:52+00:00",
+ "maj": "2026-12-27T00:09:53+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-26T13:49:52+00:00",
+   "ok_le": "2026-12-27T00:09:53+00:00",
    "nb": 15
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-26T13:49:52+00:00",
+   "ok_le": "2026-12-27T00:09:53+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-26T13:49:52+00:00",
+   "ok_le": "2026-12-27T00:09:53+00:00",
    "nb": 3
   }
  },
@@ -296,6 +296,34 @@
     "meuble",
     "publie",
     "tel"
+   ]
+  },
+  {
+   "id": "bienici:ag401491-556397654",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/ag401491-556397654",
+   "titre": "Proche Centre Ville",
+   "ville": "Magescq",
+   "cp": "40140",
+   "type": "appartement",
+   "loyer": 740,
+   "pieces": 2,
+   "chambres": 1,
+   "surface": 48,
+   "meuble": false,
+   "photo": "https://file.bienici.com/photo/ag401491-556397654_photos.ubiflow.net_401491_556397654_photos_1.jpg_INSOON_EB_5512801818_20261215121921",
+   "publie": "2026-12-15T12:31:12.242Z",
+   "saisonnier": false,
+   "extrait": "Pour toute demande concernant ce logement, nous vous invitons à déposer votre dossier de candidature en ligne en suivant le mode opératoire disponible sur la 2ème photo de l¿annonce. Dès que votre dossier est complet, no",
+   "vu_le": "2026-11-03T10:19:24+00:00",
+   "actif": true,
+   "agence": "Square Habitat Soustons",
+   "tel": "05 33 89 12 36",
+   "dispo": "2026-10-01",
+   "details": [
+    "agence",
+    "tel",
+    "dispo"
    ]
   },
   {
@@ -1287,34 +1315,6 @@
    "agence": "Square Habitat Soustons",
    "tel": "05 33 89 12 36",
    "dispo": "2026-12-25",
-   "details": [
-    "agence",
-    "tel",
-    "dispo"
-   ]
-  },
-  {
-   "id": "bienici:ag401491-556397654",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/ag401491-556397654",
-   "titre": "Proche Centre Ville",
-   "ville": "Magescq",
-   "cp": "40140",
-   "type": "appartement",
-   "loyer": 740,
-   "pieces": 2,
-   "chambres": 1,
-   "surface": 48,
-   "meuble": false,
-   "photo": "https://file.bienici.com/photo/ag401491-556397654_photos.ubiflow.net_401491_556397654_photos_1.jpg_INSOON_EB_5512801818_20261215121921",
-   "publie": "2026-10-27T22:50:12.144Z",
-   "saisonnier": false,
-   "extrait": "Pour toute demande concernant ce logement, nous vous invitons à déposer votre dossier de candidature en ligne en suivant le mode opératoire disponible sur la 2ème photo de l¿annonce. Dès que votre dossier est complet, no",
-   "vu_le": "2026-11-03T10:19:24+00:00",
-   "actif": true,
-   "agence": "Square Habitat Soustons",
-   "tel": "05 33 89 12 36",
-   "dispo": "2026-10-01",
    "details": [
     "agence",
     "tel",
