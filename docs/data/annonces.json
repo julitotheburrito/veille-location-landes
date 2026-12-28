@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T15:39:52+00:00",
+ "maj": "2026-12-28T17:49:50+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-28T15:39:52+00:00",
-   "nb": 15
+   "ok_le": "2026-12-28T17:49:50+00:00",
+   "nb": 14
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-28T15:39:52+00:00",
+   "ok_le": "2026-12-28T17:49:50+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-28T15:39:52+00:00",
+   "ok_le": "2026-12-28T17:49:50+00:00",
    "nb": 3
   }
  },
@@ -1009,7 +1009,7 @@
    "saisonnier": true,
    "extrait": "Disponibilité : Exclusivement en Bail Mobilité ou Bail Civil du 31 décembre 2026 au 26 juin 2027 maximum (contrat non renouvelable pour la saison estivale). Conditions impératives : Logement strictement non-fumeur et ani",
    "vu_le": "2026-11-24T21:19:51+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "MORNINGCROISSANT",
    "dispo": "2026-12-31",
    "tel": "",
@@ -1017,7 +1017,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-28T17:49:50+00:00"
   },
   {
    "id": "bienici:immo-facile-60774847",
