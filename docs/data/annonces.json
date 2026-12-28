@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T10:09:52+00:00",
+ "maj": "2026-12-28T12:19:52+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-28T10:09:52+00:00",
-   "nb": 14
+   "ok_le": "2026-12-28T12:19:52+00:00",
+   "nb": 13
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-28T10:09:52+00:00",
+   "ok_le": "2026-12-28T12:19:52+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-28T10:09:52+00:00",
+   "ok_le": "2026-12-28T12:19:52+00:00",
    "nb": 3
   }
  },
@@ -985,7 +985,7 @@
    "saisonnier": false,
    "extrait": "À Vieux-Boucau-Les-Bains, au coeur de la côte landaise, découvrez cet appartement T3 récent à louer, idéalement situé entre l'océan Atlantique, le lac marin et le centre-ville. Implanté dans une résidence moderne livrée ",
    "vu_le": "2026-11-25T10:29:50+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "LANDIFORNIA IMMOBILIER",
    "dispo": null,
    "tel": "0684187890",
@@ -993,7 +993,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-28T12:19:52+00:00"
   },
   {
    "id": "bienici:ag753199-562513754",
