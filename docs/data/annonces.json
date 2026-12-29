@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T16:19:54+00:00",
+ "maj": "2026-12-29T16:30:11+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-29T16:19:54+00:00",
+   "ok_le": "2026-12-29T16:30:11+00:00",
    "nb": 14
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-29T16:19:54+00:00",
-   "nb": 11
+   "ok_le": "2026-12-29T16:30:11+00:00",
+   "nb": 12
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-29T16:19:54+00:00",
+   "ok_le": "2026-12-29T16:30:11+00:00",
    "nb": 3
   }
  },
@@ -1172,6 +1172,37 @@
     "tel"
    ],
    "retire_le": "2026-12-21T16:20:12+00:00"
+  },
+  {
+   "id": "orpi:cc28a4c5-f5ca-4318-b362-503aa075c695",
+   "source": "Orpi",
+   "url": "https://www.orpi.com/annonce-location-appartement-t2-soustons-40140-cc28a4c5-f5ca-4318-b362-503aa075c695/",
+   "titre": "Appartement 2 pièces",
+   "ville": "Soustons",
+   "cp": null,
+   "type": "appartement",
+   "loyer": 750,
+   "pieces": 2,
+   "chambres": 1,
+   "surface": 65.09,
+   "meuble": false,
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cc28a4c5-f5ca-4318-b362-503aa075c695--912dfeaa-dd31-4be5-bc47-38236f5aaf05.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=9afed8bf1cdba838171af7c0ca07d2af21b3882c",
+   "publie": "2026-10-02",
+   "saisonnier": false,
+   "extrait": "Cette cuisine moderne et fonctionnelle dispose de nombreux rangements, d'un plan de travail en bois, d'une plaque de cuisson et d'un four. L'évier est intégré au plan de travail. La crédence verte apporte une touche de c",
+   "vu_le": "2026-12-29T16:30:11+00:00",
+   "actif": true,
+   "agence": "Orpi Mone Martinaud Gestion Soustons",
+   "tel": "05 58 41 12 90",
+   "dispo": null,
+   "details": [
+    "agence",
+    "chambres",
+    "dispo",
+    "meuble",
+    "publie",
+    "tel"
+   ]
   },
   {
    "id": "orpi:1d054b99-d9ed-4d0a-b7d0-0b97565ab9b2",
