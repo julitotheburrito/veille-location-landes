@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T12:29:58+00:00",
+ "maj": "2026-12-30T12:49:54+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,19 +17,19 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-30T12:29:58+00:00",
-   "nb": 14
+   "ok_le": "2026-12-30T12:49:54+00:00",
+   "nb": 13
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-30T12:29:58+00:00",
+   "ok_le": "2026-12-30T12:49:54+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2026-12-30T12:29:58+00:00",
+   "ok_le": "2026-12-30T12:49:54+00:00",
    "nb": 3
   }
  },
@@ -52,7 +52,7 @@
    "saisonnier": false,
    "extrait": "Maison T4 de 2008 d'une superficie habitable de 119 m² sur une belle parcelle de 1500m² , comprenant en rdc un séjour cuisine salle à manger, un cellier, 2 chambres, une salle d'eau, un wc. A l'étage une chambre et une m",
    "vu_le": "2026-12-28T15:29:53+00:00",
-   "actif": true,
+   "actif": false,
    "agence": "AGENCE DES PINS",
    "dispo": null,
    "tel": "05 58 89 79 12",
@@ -60,7 +60,8 @@
     "agence",
     "dispo",
     "tel"
-   ]
+   ],
+   "retire_le": "2026-12-30T12:49:54+00:00"
   },
   {
    "id": "bienici:immo-facile-37552573",
