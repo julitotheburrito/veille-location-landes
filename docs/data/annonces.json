@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T10:30:13+00:00",
+ "maj": "2027-01-01T15:19:47+00:00",
  "communes": [
   "Moliets-et-Maa",
   "Soustons",
@@ -17,20 +17,20 @@
   "bienici": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2027-01-01T10:30:13+00:00",
+   "ok_le": "2027-01-01T15:19:47+00:00",
    "nb": 13
   },
   "orpi": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2027-01-01T10:30:13+00:00",
+   "ok_le": "2027-01-01T15:19:47+00:00",
    "nb": 11
   },
   "paruvendu": {
    "echecs": 0,
    "erreur": null,
-   "ok_le": "2027-01-01T10:30:13+00:00",
-   "nb": 2
+   "ok_le": "2027-01-01T15:19:47+00:00",
+   "nb": 3
   }
  },
  "annonces": [
@@ -160,12 +160,12 @@
    "chambres": 3,
    "surface": 85.0,
    "meuble": true,
-   "photo": "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/8a/23/LzU2MjA4Ni81Njk0NTY4OTQvcGhvdG9zLzEuanBnPzIwMjYxMjI2MTQ0MzQz_rct?func=crop&w=320&gravity=auto",
+   "photo": "https://img.paruvendu.fr/_static_/2026123011/communfo/img/sitemobile/transparent_1x1.png",
    "publie": "2026-12-26",
    "saisonnier": false,
    "extrait": "À Seignosse, appartement T4 meublé de 85 m² à louer. Ce logement dispose d'un grand séjour, d'une cuisine équipée, d'un jardin, d'un balcon, ainsi que de deux salles de bain. Stationnement possible et proximité des comme",
    "vu_le": "2026-12-26T12:59:50+00:00",
-   "actif": false,
+   "actif": true,
    "agence": null,
    "dispo": null,
    "tel": null,
@@ -174,8 +174,7 @@
     "dispo",
     "meuble",
     "tel"
-   ],
-   "retire_le": "2026-12-31T04:19:54+00:00"
+   ]
   },
   {
    "id": "bienici:guy-hoquet-18-GT0062-2570",
